@@ -1,0 +1,23 @@
+# Lambda sweep configuration
+# Explores the full accuracy-vs-cost tradeoff space
+
+task: mapping
+vocab_size: 60
+n_study: 40
+n_exam: 30
+distractor_ratio: 0.4
+
+episodes: 500
+lr: 0.05
+n_eval: 30
+
+top_k: 5
+budget: null
+cost_norm: 100
+
+methods: "store_all,store_none,heuristic_novelty,learned"
+lambdas: [0.0, 0.05, 0.1, 0.2, 0.3, 0.5]
+seeds: [0, 1, 2, 3, 4]
+
+llm: mock
+output_dir: results/sweep_lambda

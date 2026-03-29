@@ -1,0 +1,24 @@
+# Default experiment configuration
+# Run: python run_experiment.py --config configs/default.yaml
+# (or just use CLI args — this file documents the defaults)
+
+task: mapping
+vocab_size: 60
+n_study: 40
+n_exam: 30
+distractor_ratio: 0.4
+
+episodes: 300
+lr: 0.05
+n_eval: 20
+
+top_k: 5
+budget: null
+cost_norm: 100
+
+methods: "store_all,store_none,heuristic_novelty,learned"
+lambdas: [0.0, 0.1, 0.3]
+seeds: [0, 1, 2]
+
+llm: mock
+output_dir: results

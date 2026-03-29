@@ -1,0 +1,38 @@
+# === Paper / LaTeX ===
+paper/
+main_tex.old
+main_tex.prof
+bibl_old
+
+# === Claim verification scripts (not part of the project) ===
+check_claims.py
+check_curves.py
+verify_claims.py
+
+# === Conversation logs ===
+conversation.txt
+
+# === Python bytecode ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === Generated figures (reproducible via generate_plots.py) ===
+figures/
+
+# === Raw results backup (paper_mapping/ is canonical) ===
+results/raw_paper_mapping_20260317/
+results/*.csv
+results/*.json
+results/policy_*.json
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

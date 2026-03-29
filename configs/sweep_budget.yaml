@@ -1,0 +1,26 @@
+# Budget sweep configuration
+# Tests hard memory caps forcing selective storage
+
+task: mapping
+vocab_size: 60
+n_study: 40
+n_exam: 30
+distractor_ratio: 0.4
+
+episodes: 300
+lr: 0.05
+n_eval: 20
+
+top_k: 5
+cost_norm: 100
+
+# Budget values: from tight to generous
+# (full store-all costs ~440 tokens)
+budgets: [50, 100, 150, 200, 300, 500]
+
+methods: "store_all,store_none,heuristic_novelty,learned"
+lambdas: [0.0, 0.1]
+seeds: [0, 1, 2]
+
+llm: mock
+output_dir: results/sweep_budget
